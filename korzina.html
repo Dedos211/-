@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stortik — Корзина</title>
+  <link rel="stylesheet" href="stortik.css">
+</head>
+<body class="page-cart">
+  <header class="header">
+    <a href="stortik-index.html" class="logo"><span>S</span>tortik</a>
+    <nav class="nav">
+      <a href="stortik-catalog.html">Каталог</a>
+      <a href="stortik-index.html#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+      <a href="korzina.html" class="nav__cart active">Корзина <span class="badge" hidden>0</span></a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="cart-head">
+      <div>
+        <h1>Моя корзина<span>.</span></h1>
+        <p id="cart-sub"></p>
+      </div>
+      <button class="cart-clear" id="clear" type="button" hidden>Очистить корзину</button>
+    </div>
+
+    <div class="cart-layout" id="cart"></div>
+  </main>
+
+  <footer class="footer" id="contacts" style="margin-top:0">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="logo"><span style="color:var(--red)">S</span>tortik</div>
+          <p>Торты, от которых хочется улыбаться.</p>
+        </div>
+        <div class="footer__col footer__col--menu">
+          <h4>Меню</h4>
+          <a href="stortik-catalog.html">Каталог</a>
+          <a href="stortik-index.html#about">О нас</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+        <div class="footer__col">
+          <h4>Контакты:</h4>
+          <p>Телефон: +7 777 777 6767</p>
+          <p>Адрес: ул.Пушкина, дом.Калатушкина</p>
+          <a href="mailto:Sportsmeni@gmail.com">Sportsmeni@gmail.com</a>
+        </div>
+      </div>
+      <hr class="footer__line">
+      <p class="footer__copy">© 2026 Stortik. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-labelledby="modal-title">
+      <div class="empty__mark"></div>
+      <h2 id="modal-title">Спасибо за заказ!</h2>
+      <p>Мы уже собираем ваш торт. Скоро с вами свяжутся для подтверждения.</p>
+      <a href="stortik-catalog.html" class="btn">Вернуться в каталог →</a>
+    </div>
+  </div>
+
+  <script src="stortik.js"></script>
+</body>
+</html>
